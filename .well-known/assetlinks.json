@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.blueewilza_dot.twa",
+        "sha256_cert_fingerprints": ["A0:24:19:52:58:8E:49:C3:06:82:BE:38:BF:DF:7F:37:2E:3C:04:FF:DD:A4:74:F5:88:57:95:4A:47:B2:26:45"]
+      }
+    }]
